@@ -4,6 +4,7 @@
 
 ## 📅 按日期
 
+- [[trending-2026-12-01]]
 - [[trending-2026-11-30]]
 - [[trending-2026-11-29]]
 - [[trending-2026-11-28]]
@@ -168,7 +169,7 @@
 | calesthio/openmontage | 13 | 09-14 |
 | alibaba/open-code-review | 16 | 11-17 |
 | debpalash/voicestudio | 13 | 10-15 |
-| cursor/plugins | 25 | 11-30 |
+| cursor/plugins | 26 | 12-01 |
 | graphify-labs/graphify | 13 | 11-01 |
 | anthropics/claude-plugins-official | 14 | 11-15 |
 | ruvnet/ruflo | 12 | 10-22 |
@@ -177,14 +178,14 @@
 | hkuds/vibe-trading | 13 | 11-17 |
 | anthropics/knowledge-work-plugins | 11 | 10-24 |
 | tauricresearch/tradingagents | 11 | 10-24 |
-| github/spec-kit | 23 | 11-30 |
-| mvanhorn/last30days-skill | 25 | 11-30 |
+| github/spec-kit | 24 | 12-01 |
+| mvanhorn/last30days-skill | 26 | 12-01 |
 | paperclipai/paperclip | 11 | 11-03 |
 | composiohq/awesome-claude-skills | 10 | 10-14 |
 | harry0703/moneyprinterturbo | 10 | 10-14 |
 | heygen-com/hyperframes | 10 | 10-15 |
 | jamiepine/voicebox | 11 | 11-09 |
-| hkuds/cli-anything | 22 | 11-30 |
+| hkuds/cli-anything | 23 | 12-01 |
 | comfy-org/comfyui | 10 | 10-23 |
 | koala73/worldmonitor | 11 | 11-17 |
 | pingdotgg/t3code | 13 | 11-19 |
@@ -258,10 +259,10 @@
 | google/skills | 9 | 11-07 |
 | hugohe3/ppt-master | 6 | 10-13 |
 | morluto/rea | 6 | 10-15 |
-| earendil-works/pi | 17 | 11-30 |
-| imbad0202/academic-research-skills | 15 | 11-30 |
+| earendil-works/pi | 18 | 12-01 |
+| imbad0202/academic-research-skills | 16 | 12-01 |
 | rmyndharis/openwa | 6 | 10-21 |
-| firecrawl/firecrawl | 17 | 11-30 |
+| firecrawl/firecrawl | 18 | 12-01 |
 | pbakaus/impeccable | 6 | 11-01 |
 | apple/container | 5 | 06-26 |
 | refactoringhq/tolaria | 5 | 07-02 |
@@ -305,7 +306,7 @@
 | everyinc/compound-engineering-plugin | 5 | 10-23 |
 | headroomlabs-ai/headroom | 6 | 11-15 |
 | snailsploit/claude-red | 6 | 11-16 |
-| superdesigndev/treg | 14 | 11-30 |
+| superdesigndev/treg | 15 | 12-01 |
 | vercel-labs/scriptc | 5 | 11-03 |
 | music-assistant/server | 4 | 06-17 |
 | google-labs-code/design.md | 4 | 06-28 |
@@ -338,7 +339,7 @@
 | osmantic/ods | 4 | 09-02 |
 | gitlawb/openclaude | 4 | 09-04 |
 | ibelick/ui-skills | 4 | 09-04 |
-| jingyaogong/minimind | 16 | 11-30 |
+| jingyaogong/minimind | 17 | 12-01 |
 | significant-gravitas/autogpt | 4 | 09-06 |
 | blader/humanizer | 5 | 11-04 |
 | maziyarpanahi/openmed | 4 | 09-07 |
@@ -368,7 +369,7 @@
 | tencent/teamai-cli | 4 | 10-14 |
 | aws/agent-toolkit-for-aws | 5 | 11-05 |
 | sgl-project/sglang | 4 | 10-15 |
-| fission-ai/openspec | 16 | 11-30 |
+| fission-ai/openspec | 17 | 12-01 |
 | krillinai/opencreator | 4 | 10-18 |
 | the-swarm-corporation/autohedge | 4 | 10-18 |
 | anthropics/claude-code-action | 4 | 10-20 |
@@ -379,7 +380,7 @@
 | paperless-ngx/paperless-ngx | 4 | 11-02 |
 | hyprwm/hyprland | 4 | 11-03 |
 | lfnovo/open-notebook | 4 | 11-03 |
-| p-e-w/heretic | 12 | 11-30 |
+| p-e-w/heretic | 13 | 12-01 |
 | vercel-labs/skills | 4 | 11-03 |
 | x1xhlol/system-prompts-and-models-of-ai-tools | 3 | 06-12 |
 | phuryn/pm-skills | 3 | 06-13 |
@@ -569,7 +570,7 @@
 | hpcaitech/open-sora | 2 | 09-09 |
 | jo-inc/camofox-browser | 2 | 09-09 |
 | maotoumao/musicfree | 2 | 09-09 |
-| microsoft/markitdown | 13 | 11-30 |
+| microsoft/markitdown | 14 | 12-01 |
 | moontechlab/lunatv | 2 | 09-09 |
 | neka-nat/freecad-mcp | 2 | 09-09 |
 | nowork-studio/notfair-plugin | 2 | 09-09 |
@@ -594,7 +595,7 @@
 | vercel/eve | 2 | 09-18 |
 | ankitects/anki | 2 | 09-19 |
 | tradesdontlie/tradingview-mcp | 2 | 09-19 |
-| google-labs-code/stitch-skills | 19 | 11-30 |
+| google-labs-code/stitch-skills | 20 | 12-01 |
 | higgsfield-ai/higgsfield | 2 | 09-21 |
 | cloudflare/mcp-server-cloudflare | 2 | 09-22 |
 | cloudflare/quiche | 2 | 09-22 |
@@ -604,7 +605,7 @@
 | agent-substrate/substrate | 2 | 09-24 |
 | browserbase/stagehand | 2 | 09-24 |
 | paddlepaddle/paddleocr | 2 | 09-24 |
-| zhouxiaoka/autoclip | 13 | 11-30 |
+| zhouxiaoka/autoclip | 14 | 12-01 |
 | fastapi/full-stack-fastapi-template | 2 | 09-25 |
 | google/ax | 2 | 09-25 |
 | simplifyjobs/summer2027-internships | 2 | 09-25 |
@@ -620,11 +621,11 @@
 | microsoft/skillopt | 2 | 09-30 |
 | byoungd/up | 2 | 10-01 |
 | cloudflare/vinext | 2 | 10-01 |
-| colbymchenry/codegraph | 12 | 11-30 |
+| colbymchenry/codegraph | 13 | 12-01 |
 | t8y2/dbx | 2 | 10-01 |
 | liquidslr/system-design-notes | 2 | 10-09 |
 | reconurge/flowsint | 2 | 10-09 |
-| tracer-cloud/opensre | 13 | 11-30 |
+| tracer-cloud/opensre | 14 | 12-01 |
 | microsoft/trellis.2 | 2 | 10-11 |
 | apify/apify-mcp-server | 2 | 10-15 |
 | xtool-org/xtool | 2 | 10-15 |
@@ -798,7 +799,7 @@
 | amadeusprotocol/node | 1 | 08-20 |
 | marceloprates/prettymaps | 1 | 08-20 |
 | dani-garcia/vaultwarden | 1 | 08-24 |
-| mastra-ai/mastra | 12 | 11-30 |
+| mastra-ai/mastra | 13 | 12-01 |
 | nvidia/megatron-lm | 1 | 08-28 |
 | rohitg00/agentmemory | 1 | 08-28 |
 | thedotmack/claude-mem | 1 | 08-28 |
@@ -930,7 +931,7 @@
 | vert-sh/vert | 1 | 10-10 |
 | getnao/nao | 1 | 10-11 |
 | hunxbyts/ghosttrack | 1 | 10-11 |
-| xiaoyouchr/ghost-downloader-3 | 12 | 11-30 |
+| xiaoyouchr/ghost-downloader-3 | 13 | 12-01 |
 | microsoft/bitnet | 1 | 10-13 |
 | 1panel-dev/maxkb | 1 | 10-14 |
 | nvidia/personaplex | 1 | 10-14 |
@@ -974,7 +975,7 @@
 | dsx-ai-factory/nvke | 1 | 11-09 |
 | meta/astryx | 5 | 11-13 |
 | google-deepmind/mujoco | 2 | 11-10 |
-| swe-agent/mini-swe-agent | 12 | 11-30 |
+| swe-agent/mini-swe-agent | 13 | 12-01 |
 | neuml/txtai | 1 | 11-09 |
 | googlecolab/google-colab-cli | 1 | 11-09 |
 | humanlayer/12-factor-agents | 1 | 11-09 |
@@ -988,7 +989,7 @@
 | getarcaneapp/arcane | 2 | 11-19 |
 | deanchensj/jiangshan-map | 2 | 11-19 |
 | nvidia/skillevaluator | 5 | 11-19 |
-| google-research/paper-orchestra | 11 | 11-30 |
+| google-research/paper-orchestra | 12 | 12-01 |
 | vstorm-co/agenticos | 1 | 11-17 |
 | isair/jarvis | 1 | 11-17 |
 | googlechrome/modern-web-guidance-src | 6 | 11-17 |
@@ -1001,15 +1002,15 @@
 | sgl-project/sglang-omni | 2 | 11-12 |
 | whitetowerai/ohmygame | 2 | 11-12 |
 | googleads/google-ads-mcp | 1 | 11-12 |
-| nginx/nginx | 11 | 11-30 |
-| openvinotoolkit/openvino | 12 | 11-30 |
+| nginx/nginx | 12 | 12-01 |
+| openvinotoolkit/openvino | 13 | 12-01 |
 | agentscope-ai/agentscope | 10 | 11-29 |
-| awslabs/cli-agent-orchestrator | 7 | 11-30 |
+| awslabs/cli-agent-orchestrator | 8 | 12-01 |
 | pytorch/torchtitan | 5 | 11-28 |
 | appwrite/appwrite | 2 | 11-20 |
 | apache/airflow | 2 | 11-23 |
-| phone-harness/phone-harness | 7 | 11-30 |
-| flashml-org/freevideo | 7 | 11-30 |
+| phone-harness/phone-harness | 8 | 12-01 |
+| flashml-org/freevideo | 8 | 12-01 |
 | tianma-if/edgeever | 1 | 11-24 |
 | rails/rails | 1 | 11-07 |
 | mpv-player/mpv | 1 | 11-07 |
