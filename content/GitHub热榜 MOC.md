@@ -4,6 +4,7 @@
 
 ## 📅 按日期
 
+- [[trending-2026-12-02]]
 - [[trending-2026-12-01]]
 - [[trending-2026-11-30]]
 - [[trending-2026-11-29]]
@@ -169,7 +170,7 @@
 | calesthio/openmontage | 13 | 09-14 |
 | alibaba/open-code-review | 16 | 11-17 |
 | debpalash/voicestudio | 13 | 10-15 |
-| cursor/plugins | 26 | 12-01 |
+| cursor/plugins | 27 | 12-02 |
 | graphify-labs/graphify | 13 | 11-01 |
 | anthropics/claude-plugins-official | 14 | 11-15 |
 | ruvnet/ruflo | 12 | 10-22 |
@@ -178,14 +179,14 @@
 | hkuds/vibe-trading | 13 | 11-17 |
 | anthropics/knowledge-work-plugins | 11 | 10-24 |
 | tauricresearch/tradingagents | 11 | 10-24 |
-| github/spec-kit | 24 | 12-01 |
-| mvanhorn/last30days-skill | 26 | 12-01 |
+| github/spec-kit | 25 | 12-02 |
+| mvanhorn/last30days-skill | 27 | 12-02 |
 | paperclipai/paperclip | 11 | 11-03 |
 | composiohq/awesome-claude-skills | 10 | 10-14 |
 | harry0703/moneyprinterturbo | 10 | 10-14 |
 | heygen-com/hyperframes | 10 | 10-15 |
 | jamiepine/voicebox | 11 | 11-09 |
-| hkuds/cli-anything | 23 | 12-01 |
+| hkuds/cli-anything | 24 | 12-02 |
 | comfy-org/comfyui | 10 | 10-23 |
 | koala73/worldmonitor | 11 | 11-17 |
 | pingdotgg/t3code | 13 | 11-19 |
@@ -260,9 +261,9 @@
 | hugohe3/ppt-master | 6 | 10-13 |
 | morluto/rea | 6 | 10-15 |
 | earendil-works/pi | 18 | 12-01 |
-| imbad0202/academic-research-skills | 16 | 12-01 |
+| imbad0202/academic-research-skills | 17 | 12-02 |
 | rmyndharis/openwa | 6 | 10-21 |
-| firecrawl/firecrawl | 18 | 12-01 |
+| firecrawl/firecrawl | 19 | 12-02 |
 | pbakaus/impeccable | 6 | 11-01 |
 | apple/container | 5 | 06-26 |
 | refactoringhq/tolaria | 5 | 07-02 |
@@ -339,7 +340,7 @@
 | osmantic/ods | 4 | 09-02 |
 | gitlawb/openclaude | 4 | 09-04 |
 | ibelick/ui-skills | 4 | 09-04 |
-| jingyaogong/minimind | 17 | 12-01 |
+| jingyaogong/minimind | 18 | 12-02 |
 | significant-gravitas/autogpt | 4 | 09-06 |
 | blader/humanizer | 5 | 11-04 |
 | maziyarpanahi/openmed | 4 | 09-07 |
@@ -369,7 +370,7 @@
 | tencent/teamai-cli | 4 | 10-14 |
 | aws/agent-toolkit-for-aws | 5 | 11-05 |
 | sgl-project/sglang | 4 | 10-15 |
-| fission-ai/openspec | 17 | 12-01 |
+| fission-ai/openspec | 18 | 12-02 |
 | krillinai/opencreator | 4 | 10-18 |
 | the-swarm-corporation/autohedge | 4 | 10-18 |
 | anthropics/claude-code-action | 4 | 10-20 |
@@ -570,7 +571,7 @@
 | hpcaitech/open-sora | 2 | 09-09 |
 | jo-inc/camofox-browser | 2 | 09-09 |
 | maotoumao/musicfree | 2 | 09-09 |
-| microsoft/markitdown | 14 | 12-01 |
+| microsoft/markitdown | 15 | 12-02 |
 | moontechlab/lunatv | 2 | 09-09 |
 | neka-nat/freecad-mcp | 2 | 09-09 |
 | nowork-studio/notfair-plugin | 2 | 09-09 |
@@ -595,7 +596,7 @@
 | vercel/eve | 2 | 09-18 |
 | ankitects/anki | 2 | 09-19 |
 | tradesdontlie/tradingview-mcp | 2 | 09-19 |
-| google-labs-code/stitch-skills | 20 | 12-01 |
+| google-labs-code/stitch-skills | 21 | 12-02 |
 | higgsfield-ai/higgsfield | 2 | 09-21 |
 | cloudflare/mcp-server-cloudflare | 2 | 09-22 |
 | cloudflare/quiche | 2 | 09-22 |
@@ -605,7 +606,7 @@
 | agent-substrate/substrate | 2 | 09-24 |
 | browserbase/stagehand | 2 | 09-24 |
 | paddlepaddle/paddleocr | 2 | 09-24 |
-| zhouxiaoka/autoclip | 14 | 12-01 |
+| zhouxiaoka/autoclip | 15 | 12-02 |
 | fastapi/full-stack-fastapi-template | 2 | 09-25 |
 | google/ax | 2 | 09-25 |
 | simplifyjobs/summer2027-internships | 2 | 09-25 |
@@ -621,11 +622,11 @@
 | microsoft/skillopt | 2 | 09-30 |
 | byoungd/up | 2 | 10-01 |
 | cloudflare/vinext | 2 | 10-01 |
-| colbymchenry/codegraph | 13 | 12-01 |
+| colbymchenry/codegraph | 14 | 12-02 |
 | t8y2/dbx | 2 | 10-01 |
 | liquidslr/system-design-notes | 2 | 10-09 |
 | reconurge/flowsint | 2 | 10-09 |
-| tracer-cloud/opensre | 14 | 12-01 |
+| tracer-cloud/opensre | 15 | 12-02 |
 | microsoft/trellis.2 | 2 | 10-11 |
 | apify/apify-mcp-server | 2 | 10-15 |
 | xtool-org/xtool | 2 | 10-15 |
@@ -799,7 +800,7 @@
 | amadeusprotocol/node | 1 | 08-20 |
 | marceloprates/prettymaps | 1 | 08-20 |
 | dani-garcia/vaultwarden | 1 | 08-24 |
-| mastra-ai/mastra | 13 | 12-01 |
+| mastra-ai/mastra | 14 | 12-02 |
 | nvidia/megatron-lm | 1 | 08-28 |
 | rohitg00/agentmemory | 1 | 08-28 |
 | thedotmack/claude-mem | 1 | 08-28 |
@@ -885,7 +886,7 @@
 | browser-use/browser-harness | 1 | 09-21 |
 | fareedkhan-dev/train-llm-from-scratch | 1 | 09-21 |
 | mihail911/modern-software-dev-assignments | 1 | 09-21 |
-| bendlang/bend | 3 | 11-26 |
+| bendlang/bend | 4 | 12-02 |
 | cv-cat/douyin_spider | 1 | 09-22 |
 | jakubantalik/thinking-orbs | 1 | 09-22 |
 | owainlewis/awesome-artificial-intelligence | 1 | 09-22 |
@@ -931,7 +932,7 @@
 | vert-sh/vert | 1 | 10-10 |
 | getnao/nao | 1 | 10-11 |
 | hunxbyts/ghosttrack | 1 | 10-11 |
-| xiaoyouchr/ghost-downloader-3 | 13 | 12-01 |
+| xiaoyouchr/ghost-downloader-3 | 14 | 12-02 |
 | microsoft/bitnet | 1 | 10-13 |
 | 1panel-dev/maxkb | 1 | 10-14 |
 | nvidia/personaplex | 1 | 10-14 |
@@ -975,7 +976,7 @@
 | dsx-ai-factory/nvke | 1 | 11-09 |
 | meta/astryx | 5 | 11-13 |
 | google-deepmind/mujoco | 2 | 11-10 |
-| swe-agent/mini-swe-agent | 13 | 12-01 |
+| swe-agent/mini-swe-agent | 14 | 12-02 |
 | neuml/txtai | 1 | 11-09 |
 | googlecolab/google-colab-cli | 1 | 11-09 |
 | humanlayer/12-factor-agents | 1 | 11-09 |
@@ -1002,13 +1003,13 @@
 | sgl-project/sglang-omni | 2 | 11-12 |
 | whitetowerai/ohmygame | 2 | 11-12 |
 | googleads/google-ads-mcp | 1 | 11-12 |
-| nginx/nginx | 12 | 12-01 |
-| openvinotoolkit/openvino | 13 | 12-01 |
-| agentscope-ai/agentscope | 10 | 11-29 |
-| awslabs/cli-agent-orchestrator | 8 | 12-01 |
-| pytorch/torchtitan | 5 | 11-28 |
+| nginx/nginx | 13 | 12-02 |
+| openvinotoolkit/openvino | 14 | 12-02 |
+| agentscope-ai/agentscope | 11 | 12-02 |
+| awslabs/cli-agent-orchestrator | 9 | 12-02 |
+| pytorch/torchtitan | 6 | 12-02 |
 | appwrite/appwrite | 2 | 11-20 |
-| apache/airflow | 2 | 11-23 |
+| apache/airflow | 3 | 12-02 |
 | phone-harness/phone-harness | 8 | 12-01 |
 | flashml-org/freevideo | 8 | 12-01 |
 | tianma-if/edgeever | 1 | 11-24 |
@@ -1189,3 +1190,5 @@
 - #八日同序与上下文入口 — 主榜 11 条自 11-20 起连续第 8 天同序，本期 24 条全部回榜、无首次进正文；补充位集中在「agent 的上下文从哪来」：markitdown（文档）、codegraph（代码图谱）、spec-kit + OpenSpec（规格）、academic-research-skills（研究流程），权限侧是 treg（凭据注册表）；firecrawl +1,046 最高日增，treg 5.5% 最高相对增幅
 
 - #九日同序与两把尺子合一 — 主榜 11 条自 11-20 起连续第 9 天同序；24 条中 22 条与上一期重合，torchtitan（训练底座）与 paper-orchestra（研究流程）回榜；Ghost-Downloader-3 以 +836 最高日增与 4.3% 最高相对增幅同时拿下（分母 1.93 万），20 万星的 firecrawl 只有 0.4%
+
+- #十三日同序与外圈回榜 — 主榜 11 条自 11-20 起连续第 13 天同序；补充位换回 airflow / torchtitan / agentscope / bend 四张老面孔（2015–2024 建），日增 12–77；Ghost-Downloader-3 +821 拿最高日增，autoclip 4.0% 拿最高相对增幅
